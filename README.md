@@ -99,6 +99,8 @@ Then enter a prompt, for example:
 
 **Other clients** accept the same URL — e.g. VS Code agent mode or Claude Desktop. For a quick check without an LLM, use the [MCP Inspector](https://github.com/modelcontextprotocol/inspector): `npx @modelcontextprotocol/inspector`, connect to the URL, and call `get_reference_usecases` directly.
 
+Microsoft documents separate MCP integration paths for **Microsoft Copilot Chat** ([declarative-agent MCP plugins](https://learn.microsoft.com/en-us/plugins/build-mcp-plugins)) and **Microsoft Copilot Cowork** ([remote MCP server plugins](https://learn.microsoft.com/en-us/plugins/configure-plugin-mcp-servers)). Neither integration has been verified with this server; see [issue #20](https://github.com/rukasakurai/usecase-coach/issues/20).
+
 > The default Azure deployment requires authentication: the client must present a valid Microsoft Entra token (see [Authentication](#authentication)). A deployment is only public if it explicitly opts out of auth.
 
 ### Authentication
